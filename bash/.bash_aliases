@@ -34,3 +34,6 @@ alias bwp='bitwarden-password --clipboard'
 
 # Go
 alias go='docker run --rm --network=host -w /app -v "$(pwd):/app" golang:latest'
+
+# canopusmanagerctl (added from canopusmanager repo root)
+alias canopusmanagerctl="$HOME/work/canopus/canopusmanager/dist/canopusmanagerctl"

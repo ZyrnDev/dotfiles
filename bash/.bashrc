@@ -143,6 +143,10 @@ if [ -f "$HOME/.cargo/env" ]; then
     . "$HOME/.cargo/env"
 fi
 
+if [ -f "$HOME/.bkt.env" ]; then
+    . "$HOME/.bkt.env"
+fi
+
 # set default editor
 export EDITOR="nano"
 export VISUAL="nano"
